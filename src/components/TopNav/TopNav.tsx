@@ -42,7 +42,7 @@ function TopNav() {
             );
           })}
         </div>
-        <ArrowButton />
+        <ArrowButton text="Hire Talent"/>
       </div>
     </div>
   );

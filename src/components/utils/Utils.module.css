@@ -1,0 +1,25 @@
+.ArrowButton {
+  position: relative;
+}
+
+.ArrowButton::after {
+  content: "";
+  height: 100%;
+  left: 0;
+  top: 0;
+  width: 0px;
+  position: absolute;
+  transition: all 0.3s ease 0s;
+  -webkit-transition: all 0.3s ease 0s;
+  cursor: pointer;
+  z-index: -1;
+}
+
+.ArrowButton:hover::after {
+  width: 100%;
+  background-color: #facc00;
+  z-index: 3;
+}
+.ArrowButton:hover div {
+  color: black;
+}

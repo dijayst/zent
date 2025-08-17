@@ -1,0 +1,16 @@
+import { ArrowRight } from "lucide-react";
+import React from "react";
+import styles from "./Utils.module.css"
+
+export function ArrowButton() {
+  return (
+    <button
+      className={`${styles.ArrowButton}  cursor-pointer overflow-hidden bg-black text-white  px-6 py-3 rounded-[2rem]`}
+    >
+      <div className={`flex relative z-[10] cursor-pointer items-center gap-3`}>
+        <span>Hire Talent</span>
+        <ArrowRight />
+      </div>
+    </button>
+  );
+}

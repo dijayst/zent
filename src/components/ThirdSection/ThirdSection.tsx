@@ -19,7 +19,10 @@ function ThirdSection() {
         <div className="grid grid-cols-2 mt-[2rem] gap-[4rem]">
           {allIndustries.map((item, index) => {
             return (
-              <div className="border-b flex gap-[2rem] py-[2rem] items-center text-4xl border-gray-200">
+              <div
+                key={index + 1}
+                className="border-b flex gap-[2rem] py-[2rem] items-center text-4xl border-gray-200"
+              >
                 <h1 className="text-5xl text-gray-700">0{index + 1}</h1>
                 <h1>{item}</h1>
               </div>

@@ -1,0 +1,7 @@
+.right_arrow {
+  visibility: hidden;
+}
+
+.list_parent:hover .right_arrow {
+  visibility: visible;
+}

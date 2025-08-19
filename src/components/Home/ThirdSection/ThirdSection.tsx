@@ -1,5 +1,6 @@
+import { ArrowButton } from "@/components/utils/Button";
 import React from "react";
-import { ArrowButton } from "../utils/Button";
+
 
 function ThirdSection() {
   const allIndustries = [

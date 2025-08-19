@@ -14,3 +14,15 @@ export function ArrowButton({text}:{text:string}) {
     </button>
   );
 }
+export function WhiteButton({ text }: { text: string }) {
+  return (
+    <button
+      className={`cursor-pointer overflow-hidden bg-white text-black  px-6 py-3 rounded-[2rem]`}
+    >
+      <div className={`flex relative z-[10] cursor-pointer items-center gap-3`}>
+        <span>{text}</span>
+        <ArrowRight />
+      </div>
+    </button>
+  );
+}

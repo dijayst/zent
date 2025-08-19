@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Raleway } from "next/font/google";
 import "./globals.css";
 import TopNav from "@/components/TopNav/TopNav";
+import Footer from "@/components/Footer/Footer";
 
 const raleway = Raleway({
   variable: "--font-raleway",
@@ -23,6 +24,7 @@ export default function RootLayout({
       <body className={`${raleway.className} antialiased`}>
         <TopNav />
         {children}
+        <Footer />
       </body>
     </html>
   );
